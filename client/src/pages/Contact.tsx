@@ -104,30 +104,30 @@ export default function Contact() {
                   <h3 className="text-xl font-bold text-primary">Phone</h3>
                 </div>
                 <p className="text-foreground/80 mb-6">For direct professional communication, call using the number below.</p>
-                <a href="tel:+8809697745154" aria-label="Call +880 9697-745154" className="inline-flex items-center gap-2 px-6 py-3 bg-accent text-primary font-bold rounded-lg hover:bg-accent/90 transition-all duration-300 hover:scale-105 shadow-md">
+                <a href="tel:+8801307085154" aria-label="Call +8801307085154" className="inline-flex items-center gap-2 px-6 py-3 bg-accent text-primary font-bold rounded-lg hover:bg-accent/90 transition-all duration-300 hover:scale-105 shadow-md">
                   <Phone size={16} />
-                  +880 9697-745154
+                  +8801307085154
                 </a>
               </div>
 
-              {/* Telegram Card */}
+              {/* WhatsApp Card */}
               <div className="bg-secondary/30 p-8 rounded-2xl border border-primary/10 hover:shadow-lg transition-all duration-300 group">
                 <div className="flex items-center gap-4 mb-4">
-                  <div className="w-12 h-12 rounded-full bg-[#229ed9]/10 flex items-center justify-center text-[#229ed9] group-hover:bg-[#229ed9] group-hover:text-white transition-all duration-300">
+                  <div className="w-12 h-12 rounded-full bg-[#25D366]/10 flex items-center justify-center text-[#25D366] group-hover:bg-[#25D366] group-hover:text-white transition-all duration-300">
                     <MessageCircle size={24} />
                   </div>
-                  <h3 className="text-xl font-bold text-primary">Telegram</h3>
+                  <h3 className="text-xl font-bold text-primary">WhatsApp</h3>
                 </div>
                 <p className="text-foreground/80 mb-6">
-                  For the fastest response, please message me on Telegram. I typically reply within 1 hour during business hours.
+                  For the fastest response, please message me on WhatsApp. I typically reply within 1 hour during business hours.
                 </p>
                 <a
-                  href="https://t.me/Dr_Afroza_Akter_Nishy"
+                  href="https://wa.me/dr.afroza.bd?text=Assalamualaikum."
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-[#229ed9] text-white font-bold rounded-lg hover:bg-[#1a8bc2] transition-all duration-300 hover:scale-105 shadow-md"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-[#25D366] text-white font-bold rounded-lg hover:bg-[#20bd5a] transition-all duration-300 hover:scale-105 shadow-md"
                 >
-                  Telegram <ExternalLink size={16} />
+                  WhatsApp <ExternalLink size={16} />
                 </a>
                 <p className="text-sm text-muted-foreground mt-4 italic">
                   ⚡ Average response time: 1 hour
@@ -277,8 +277,8 @@ export default function Contact() {
           <a href="https://johurul-bsc.vercel.app/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary/90 transition-colors">
             Johurul Haque <ExternalLink size={14} />
           </a>
-          <a href="https://t.me/Dr_Afroza_Akter_Nishy" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 bg-[#229ed9] text-white text-sm font-semibold rounded-lg hover:bg-[#1a8bc2] transition-colors">
-            Telegram <ExternalLink size={14} />
+          <a href="https://wa.me/dr.afroza.bd?text=Assalamualaikum." target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 bg-[#25D366] text-white text-sm font-semibold rounded-lg hover:bg-[#20bd5a] transition-colors">
+            WhatsApp <ExternalLink size={14} />
           </a>
         </div>
       </div>

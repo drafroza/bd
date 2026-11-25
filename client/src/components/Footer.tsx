@@ -62,12 +62,12 @@ export default function Footer() {
                   <MessageCircle size={14} className="text-accent" />
                 </div>
                 <a
-                  href="https://t.me/Dr_Afroza_Akter_Nishy"
+                  href="https://wa.me/dr.afroza.bd?text=Assalamualaikum."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="opacity-90 hover:text-accent transition-colors duration-300"
                 >
-                  Telegram
+                  WhatsApp
                 </a>
               </div>
               <div className="flex items-center gap-3">
@@ -106,22 +106,22 @@ export default function Footer() {
 
       {/* Floating Action Buttons */}
       <div className="fixed bottom-3 right-3 flex flex-col gap-2 md:bottom-6 md:right-6 md:gap-3 z-40">
-        {/* Telegram Button */}
+        {/* WhatsApp Button */}
         <a
-          href="https://t.me/Dr_Afroza_Akter_Nishy"
+          href="https://wa.me/dr.afroza.bd?text=Assalamualaikum."
           target="_blank"
           rel="noopener noreferrer"
-          className="w-11 h-11 md:w-14 md:h-14 bg-[#229ed9] hover:bg-[#1a8bc2] rounded-full flex items-center justify-center text-white shadow-lg transition-all duration-300 hover:scale-110 hover:shadow-xl"
-          title="Chat on Telegram"
+          className="w-11 h-11 md:w-14 md:h-14 bg-[#25D366] hover:bg-[#20bd5a] rounded-full flex items-center justify-center text-white shadow-lg transition-all duration-300 hover:scale-110 hover:shadow-xl"
+          title="Chat on WhatsApp"
         >
           <MessageCircle size={28} />
         </a>
 
         {/* Call Button */}
         <a
-          href="tel:+8809697745154"
-          aria-label="Call +880 9697-745154"
-          title="Call +880 9697-745154"
+          href="tel:+8801307085154"
+          aria-label="Call +8801307085154"
+          title="Call +8801307085154"
           className="w-11 h-11 md:w-14 md:h-14 bg-emerald-600 hover:bg-emerald-700 rounded-full flex items-center justify-center text-white shadow-lg transition-all duration-300 hover:scale-110 hover:shadow-xl"
         >
           <Phone size={24} />
