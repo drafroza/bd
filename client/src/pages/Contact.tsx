@@ -95,61 +95,29 @@ export default function Contact() {
                 </p>
               </div>
 
-              {/* Phone */}
-              <div className="bg-secondary/30 p-8 rounded-2xl border border-primary/10 hover:shadow-lg transition-all duration-300 group">
-                <div className="flex items-center gap-4 mb-4">
-                  <div className="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-primary transition-all duration-300">
-                    <Phone size={24} />
-                  </div>
-                  <h3 className="text-xl font-bold text-primary">Phone</h3>
-                </div>
-                <p className="text-foreground/80 mb-6">For direct professional communication, call using the number below.</p>
-                <a href="tel:+8801307085154" aria-label="Call +8801307085154" className="inline-flex items-center gap-2 px-6 py-3 bg-accent text-primary font-bold rounded-lg hover:bg-accent/90 transition-all duration-300 hover:scale-105 shadow-md">
-                  <Phone size={16} />
-                  +8801307085154
+              {/* Top contact actions */}
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <a href="tel:+8801307085154" aria-label="Call Now" className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-accent text-primary font-bold rounded-lg hover:bg-accent/90 transition-all duration-300 hover:scale-[1.02] shadow-md">
+                  <Phone size={18} />
+                  Call Now
+                </a>
+                <a href="https://wa.me/dr.afroza.bd?text=Assalamualaikum." target="_blank" rel="noopener noreferrer" aria-label="Contact on WhatsApp" className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#25D366] text-white font-bold rounded-lg hover:bg-[#20bd5a] transition-all duration-300 hover:scale-[1.02] shadow-md">
+                  <MessageCircle size={18} />
+                  WhatsApp
+                </a>
+                <a href="mailto:drafroza99@gmail.com" aria-label="Send Email" className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-white text-primary font-bold rounded-lg border border-primary/15 hover:border-accent hover:text-accent transition-all duration-300 hover:scale-[1.02] shadow-sm">
+                  <Mail size={18} />
+                  Email
                 </a>
               </div>
 
-              {/* WhatsApp Card */}
-              <div className="bg-secondary/30 p-8 rounded-2xl border border-primary/10 hover:shadow-lg transition-all duration-300 group">
-                <div className="flex items-center gap-4 mb-4">
-                  <div className="w-12 h-12 rounded-full bg-[#25D366]/10 flex items-center justify-center text-[#25D366] group-hover:bg-[#25D366] group-hover:text-white transition-all duration-300">
-                    <MessageCircle size={24} />
-                  </div>
-                  <h3 className="text-xl font-bold text-primary">WhatsApp</h3>
-                </div>
-                <p className="text-foreground/80 mb-6">
-                  For the fastest response, please message me on WhatsApp. I typically reply within 1 hour during business hours.
+              {/* Location */}
+              <div className="bg-white p-6 rounded-xl border border-primary/5 shadow-sm hover:shadow-md transition-all">
+                <MapPin className="text-accent mb-4" size={24} />
+                <h4 className="font-bold text-primary mb-2">Location</h4>
+                <p className="text-foreground text-sm">
+                  Jhalakathi Sadar, Jhalakathi, Bangladesh
                 </p>
-                <a
-                  href="https://wa.me/dr.afroza.bd?text=Assalamualaikum."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-[#25D366] text-white font-bold rounded-lg hover:bg-[#20bd5a] transition-all duration-300 hover:scale-105 shadow-md"
-                >
-                  WhatsApp <ExternalLink size={16} />
-                </a>
-                <p className="text-sm text-muted-foreground mt-4 italic">
-                  ⚡ Average response time: 1 hour
-                </p>
-              </div>
-
-              {/* Email & Location Grid */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <div className="bg-white p-6 rounded-xl border border-primary/5 shadow-sm hover:shadow-md transition-all">
-                  <Mail className="text-accent mb-4" size={24} />
-                  <h4 className="font-bold text-primary mb-2">Email</h4>
-                  <a href="mailto:drafroza99@gmail.com" className="text-foreground hover:text-accent transition-colors break-all text-sm">
-                    drafroza99@gmail.com
-                  </a>
-                </div>
-                <div className="bg-white p-6 rounded-xl border border-primary/5 shadow-sm hover:shadow-md transition-all">
-                  <MapPin className="text-accent mb-4" size={24} />
-                  <h4 className="font-bold text-primary mb-2">Location</h4>
-                  <p className="text-foreground text-sm">
-                    Jhalakathi Sadar, Jhalakathi, Bangladesh
-                  </p>
-                </div>
               </div>
             </div>
 
@@ -276,9 +244,6 @@ export default function Contact() {
         <div className="flex flex-wrap items-center justify-center gap-3 mb-5">
           <a href="https://johurul-bsc.vercel.app/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary/90 transition-colors">
             Johurul Haque <ExternalLink size={14} />
-          </a>
-          <a href="https://wa.me/dr.afroza.bd?text=Assalamualaikum." target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 bg-[#25D366] text-white text-sm font-semibold rounded-lg hover:bg-[#20bd5a] transition-colors">
-            WhatsApp <ExternalLink size={14} />
           </a>
         </div>
       </div>
