@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="bg-primary text-primary-foreground">
       <div className="container py-12 md:py-16">
         {/* Main Footer Content */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 mb-8">
           {/* About Section */}
           <div>
             <h3 className="text-xl font-bold mb-4 text-white">Dr. Afroza</h3>
@@ -41,11 +41,6 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="#/contact" className="opacity-90 hover:text-accent transition-colors duration-300 inline-flex items-center gap-1 group">
-                  <span className="w-0 group-hover:w-2 h-px bg-accent transition-all duration-300" /> Contact
-                </a>
-              </li>
-              <li>
                 <a href="https://avg-durgapur.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-green-300 hover:text-green-200 transition-colors duration-300 inline-flex items-center gap-1 group">
                   <span className="w-0 group-hover:w-2 h-px bg-green-300 transition-all duration-300" /> Business Website
                 </a>
@@ -53,41 +48,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Contact Information */}
-          <div>
-            <h4 className="text-lg font-semibold mb-4 text-white">Contact</h4>
-            <div className="space-y-3 text-sm">
-              <div className="flex items-center gap-3">
-                <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center">
-                  <MessageCircle size={14} className="text-accent" />
-                </div>
-                <a
-                  href="https://wa.me/dr.afroza.bd?text=Assalamualaikum."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="opacity-90 hover:text-accent transition-colors duration-300"
-                >
-                  WhatsApp
-                </a>
-              </div>
-              <div className="flex items-center gap-3">
-                <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center">
-                  <Mail size={14} className="text-accent" />
-                </div>
-                <a href="mailto:drafroza99@gmail.com" className="opacity-90 hover:text-accent transition-colors duration-300">
-                  drafroza99@gmail.com
-                </a>
-              </div>
-              <div className="flex items-start gap-3">
-                <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center mt-0.5">
-                  <MapPin size={14} className="text-accent" />
-                </div>
-                <span className="opacity-90">
-                  Jhalakathi Sadar, Jhalakathi, Bangladesh
-                </span>
-              </div>
-            </div>
-          </div>
         </div>
 
         {/* Divider */}
