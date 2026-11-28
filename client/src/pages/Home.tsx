@@ -71,13 +71,6 @@ export default function Home() {
 
         {/* Hero Content */}
         <div className="relative z-10 container mx-auto px-4 text-center text-white fade-in-up">
-          <div className="mb-6 animate-bounce">
-            <img
-              src="/images/homepage-logo.jpg"
-              alt="Dr. Afroza Logo"
-              className="h-20 w-20 mx-auto rounded-full object-cover"
-            />
-          </div>
           <h1 className="text-5xl md:text-7xl font-bold mb-4 text-white">
             Dr. Mst. Afroza Akter Nishy
           </h1>
